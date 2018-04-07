@@ -12,7 +12,7 @@ Sign up page:
 
 Home page:
  
-![](https://github.com/NikhilaChinthakindhi/web-cloud-mobile-programming/blob/master/Lab4/Documentation/3.png)
+![](https://github.com/NikhilaChinthakindhi/web-cloud-mobile-programming/blob/master/Lab4/Documentation/3.PNG)
 
 
 Sign in page:
@@ -26,6 +26,6 @@ Sign in with Social login:
 
 Home page:
 
-![](https://github.com/NikhilaChinthakindhi/web-cloud-mobile-programming/blob/master/Lab4/Documentation/3.png) 
+![](https://github.com/NikhilaChinthakindhi/web-cloud-mobile-programming/blob/master/Lab4/Documentation/3.PNG) 
 
  
