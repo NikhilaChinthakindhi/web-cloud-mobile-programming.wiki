@@ -1,4 +1,5 @@
 **# Lab 5**
+
 **## Step Counter**
 Description: It’s an app that counts steps.
 Detailed explanation with screenshots:
