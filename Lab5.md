@@ -2,8 +2,9 @@
 
 ## **Step Counter**
 Description: It’s an app that counts steps.
+
 Detailed explanation with screenshots:
-Screenshots of the pages are shown below:
+
 Home page:
  
 ![](https://github.com/NikhilaChinthakindhi/web-cloud-mobile-programming/blob/master/Lab5/Documentation/1.jpg)
@@ -24,9 +25,10 @@ Code:
 
 
 ## **Facial Features Recognizer**
+
 Description: It’s an app that recognizes eyes and smile
+
 Detailed explanation with screenshots:
-Screenshots of the pages are shown below:
  
 ![](https://github.com/NikhilaChinthakindhi/web-cloud-mobile-programming/blob/master/Lab5/Documentation/5.jpeg)
 
