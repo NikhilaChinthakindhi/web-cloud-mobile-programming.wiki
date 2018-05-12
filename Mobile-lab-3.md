@@ -1,4 +1,4 @@
-Speech to text, text to speech and SQL Lite:
+Speech to text, text to speech and SQLite:
 
 The record button records user statements and listen button speaks out the stored statements.
 
